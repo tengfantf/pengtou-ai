@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>碰头 AI · 网页对话</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img width="40" height="40" src="icon.png" alt="" />
+      <div>
+        <h1>碰头 AI</h1>
+        <div id="space">网页对话</div>
+      </div>
+      <button class="link" id="unlink" hidden>断开配对</button>
+    </header>
+    <main>
+      <section id="pair" hidden>
+        <h2>连接这台电脑</h2>
+        <p>
+          打开碰头 AI，进入「设置 → 记忆库 → 记忆来源 → 网页版
+          AI」，生成一次性配对码。
+        </p>
+        <form>
+          <input
+            id="code"
+            autocomplete="off"
+            required
+            maxlength="16"
+            placeholder="16 位配对码"
+            aria-label="配对码"
+          /><button>配对</button>
+        </form>
+      </section>
+      <section id="connected" hidden>
+        <div class="row">
+          <h2>选择对话</h2>
+          <button id="refresh" class="link">刷新列表</button>
+        </div>
+        <p id="hint"></p>
+        <div id="rows"></div>
+        <div id="options">
+          <label class="switch"
+            ><input
+              type="checkbox"
+              id="continuous"
+              checked
+            />持续同步所选对话</label
+          >
+          <p>
+            重新打开或停留在对话页时同步新增问答。未勾选此项将停止所选对话的后续同步。
+          </p>
+          <button class="wide" id="start" disabled>导入到当前空间</button>
+        </div>
+        <div id="status" role="status" hidden>
+          <div class="row">
+            <b id="progress"></b><button class="link" id="cancel">停止</button>
+          </div>
+          <div id="fail"></div>
+        </div>
+        <p id="last"></p>
+        <details>
+          <summary id="count"></summary>
+          <div id="grants"></div>
+        </details>
+      </section>
+      <p role="alert" id="error"></p>
+    </main>
+    <footer>仅处理已加载的问答摘录 · 不读取密码或 Cookie</footer>
+    <script src="popup.js"></script>
+  </body>
+</html>

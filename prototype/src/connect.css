@@ -1,0 +1,614 @@
+.wsheet:has(.connectBody) {
+  max-width: 940px;
+}
+.wbody.connectBody {
+  max-width: 910px;
+  padding: 28px 38px;
+}
+.cxFlow,
+.cxPanel,
+.cxManage,
+.cxPreview {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  text-align: left;
+}
+.cxBetween,
+.cxLine,
+.cxHeader,
+.cxFoot,
+.cxGood,
+.cxTip,
+.cxControl > div,
+.blocked,
+.toolsearch,
+.cxRail button,
+.cxChoice,
+.cxChoice > div,
+.cxTabs,
+.pathLabel,
+.cxManage .cxControl,
+.cxFlow .cxCheck,
+.cxPreview .cxCheck,
+.cxPanel .cxCheck {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cxBetween,
+.cxChoice {
+  justify-content: space-between;
+}
+.cxBetween h2 {
+  font-size: 23px;
+  letter-spacing: -0.5px;
+}
+.cxBetween .wlink,
+.cxBetween .btn {
+  flex: none;
+}
+.cxIntro,
+.cxInfo {
+  font-size: 13px;
+  color: #607184;
+  line-height: 1.8;
+  margin: 5px 0 18px;
+}
+.m-auto {
+  --c: #027866;
+  --bg: #e7f8f1;
+}
+.m-manual {
+  --c: #976019;
+  --bg: #fff5df;
+}
+.m-work {
+  --c: #3564b8;
+  --bg: #edf3ff;
+}
+.pathfilters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.pathfilters button,
+.pathLabel {
+  color: var(--c);
+  background: var(--bg);
+  font-size: 13px;
+  font-weight: 550;
+  justify-content: center;
+  padding: 11px 6px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+}
+.pathfilters button b {
+  font-size: 12px;
+  background: white;
+  border-radius: 7px;
+  padding: 0 6px;
+}
+.pathfilters button[aria-pressed="true"],
+.pathfilters button:hover {
+  border-color: var(--c);
+}
+.pathLabel {
+  display: inline-flex;
+  padding: 4px 8px;
+  gap: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+  flex: none;
+}
+.pathLabel i {
+  font-style: normal;
+  border-left: 1px solid #7b84995e;
+  padding-left: 5px;
+}
+.toolsearch {
+  margin: 15px 0 12px;
+}
+.toolsearch .wfield {
+  flex: 1;
+  min-width: 0;
+}
+.toolsearch .wfield input,
+.toolsearch select {
+  margin: 0;
+}
+.toolpicker .toolsearch select {
+  border-radius: 9px;
+  background: white;
+  border: 1px solid #d9e0e5;
+  font: inherit;
+  padding: 0 10px;
+  appearance: auto;
+  width: 135px;
+  height: 43px;
+  cursor: pointer;
+}
+.toolpicker .toolsgrid {
+  max-height: 277px;
+  overflow: auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding-right: 2px;
+}
+.toolpicker .toolsgrid button {
+  min-height: 59px;
+  height: auto;
+  gap: 8px;
+  padding: 7px 9px;
+}
+.toolMark {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: white;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.toolMark.appLogo {
+  display: block;
+  object-fit: contain;
+  border-radius: 0;
+}
+.toolsgrid button .toolTitle {
+  background: none;
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  height: auto;
+  flex-direction: column;
+  align-items: flex-start;
+  color: inherit;
+  gap: 4px;
+}
+.toolsgrid .toolTitle b {
+  font-size: 13px;
+  font-weight: 550;
+}
+.toolsgrid .toolTitle small {
+  font-size: 11px;
+  color: var(--c);
+  font-weight: 450;
+}
+.toolsgrid button svg,
+.cxFlow svg,
+.cxManage svg,
+.cxPreview svg,
+.cxPanel svg {
+  flex: none;
+}
+.selectedtools {
+  flex-wrap: wrap;
+}
+.selectedtools small {
+  color: #748498;
+}
+.selectedtools .wlink {
+  margin-left: auto;
+}
+.cxFoot {
+  background: white;
+  justify-content: flex-end;
+  gap: 12px;
+  position: sticky;
+  bottom: 0;
+  padding: 14px 0 2px;
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  z-index: 1;
+}
+.cxFoot:empty {
+  display: none;
+}
+.cxFoot .btn:first-child:not(.primary) {
+  margin-right: auto;
+}
+.cxLayout {
+  display: grid;
+  grid-template-columns: 198px minmax(0, 1fr);
+  gap: 28px;
+}
+.cxAside {
+  border-right: 1px solid var(--line);
+  padding-right: 18px;
+  min-width: 0;
+}
+.cxProgress {
+  color: #687889;
+  font-size: 12px;
+  padding: 4px 8px 10px;
+}
+.cxRail {
+  max-height: 55vh;
+  overflow: auto;
+}
+.cxRail button {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  width: 100%;
+  padding: 10px 8px;
+  font-size: 13px;
+  text-align: left;
+  line-height: 1.45;
+  margin-bottom: 5px;
+}
+.cxRail button:hover {
+  background: var(--sub);
+}
+.cxRail button[aria-pressed="true"] {
+  color: #077864;
+  background: #eefaf7;
+  border-color: #a8dfd0;
+}
+.cxRail button div,
+.cxLine > div {
+  flex: 1;
+  min-width: 0;
+}
+.cxRail button svg,
+.cxLine > svg {
+  color: var(--teal);
+}
+.cxRail small,
+.cxLine small,
+.cxCheck div small,
+.cxDrop small {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #697a8d;
+  margin: 3px 0 0;
+}
+.cxHeader {
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.cxHeader strong {
+  font-size: 18px;
+}
+.cxHeader .pathLabel {
+  margin-left: auto;
+}
+.cxPanel .cxInfo {
+  margin-bottom: 12px;
+}
+.cxPanel input[hidden] {
+  display: none;
+}
+.cxPanel textarea {
+  width: 100%;
+  margin: 0 0 12px;
+  height: auto;
+  resize: vertical;
+  font-size: 14px;
+  border: 1px solid #d5dee7;
+  border-radius: 9px;
+  padding: 10px 14px;
+}
+.cxBox,
+.cxReview {
+  border: 1px solid #dfe6ec;
+  background: white;
+  border-radius: 12px;
+  margin: 12px 0;
+  overflow: hidden;
+}
+.cxLine,
+.cxPanel .cxCheck,
+.cxPreview .cxCheck,
+.blocked {
+  padding: 13px 15px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.65;
+  text-align: left;
+  width: 100%;
+  margin: 0;
+}
+.cxLine b,
+.cxCheck b {
+  font-weight: 550;
+}
+.cxLine .wlink {
+  font-size: 12px;
+  flex: none;
+}
+.cxChoice {
+  font-size: 13px;
+  flex-wrap: wrap;
+  margin: 12px 0 6px;
+}
+.cxChoice > div,
+.cxTabs {
+  gap: 3px;
+  padding: 3px;
+  background: #f0f4f7;
+  border-radius: 9px;
+}
+.cxTabs {
+  margin: 13px 0;
+}
+.cxChoice button,
+.cxTabs button {
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  color: #66778a;
+}
+.cxTabs button {
+  flex: 1;
+}
+.cxChoice button[aria-pressed="true"],
+.cxTabs button[aria-pressed="true"] {
+  color: #047865;
+  background: white;
+  box-shadow: 0 1px 4px #14283e18;
+  font-weight: 550;
+}
+.cxPanel .cxCheck,
+.cxPreview .cxCheck {
+  cursor: pointer;
+  align-items: flex-start;
+}
+.cxPanel > .cxCheck {
+  padding: 8px 0;
+}
+.cxCheck input[type="checkbox"] {
+  appearance: auto;
+  flex: none;
+  display: inline-block;
+  height: 16px;
+  width: 16px;
+  accent-color: var(--teal);
+  margin: 3px 0;
+  padding: 0;
+  box-shadow: none;
+}
+.cxCheck > svg {
+  margin-top: 3px;
+}
+.cxBox > * + * {
+  border-top: 1px solid #ebeff3;
+}
+.cxBox .cxCheck:hover,
+.cxReview:hover {
+  background: #f4fbfa;
+}
+.blocked {
+  background: #f7f9fb;
+  color: #6a7b8e;
+  font-size: 12px;
+  padding: 10px 15px;
+}
+.cxTip,
+.cxGood {
+  font-size: 13px;
+  color: #267365;
+  line-height: 1.7;
+  margin: 14px 0;
+}
+.cxTip {
+  background: #eff8f6;
+  border-radius: 9px;
+  padding: 10px 12px;
+  align-items: flex-start;
+}
+.cxTip svg {
+  margin-top: 3px;
+}
+.cxTip.bad {
+  background: #fff3e9;
+  color: #a24b27;
+}
+.cxLink,
+.cxFallback {
+  font-size: 13px;
+  color: var(--teal);
+  margin: 6px 0 6px 16px;
+}
+.cxFallback {
+  display: flex;
+  margin: 15px 0 0;
+  color: #62768d;
+}
+.cxLink:hover,
+.cxFallback:hover {
+  text-decoration: underline;
+}
+.cxDrop {
+  border: 1px dashed #b2c9cf;
+  border-radius: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  justify-content: center;
+  background: #f8fbfc;
+  width: 100%;
+  min-height: 135px;
+  padding: 14px;
+  color: #217566;
+}
+.cxDrop:hover,
+.cxDrop.over {
+  background: #eaf9f5;
+  border-color: var(--teal);
+}
+.cxFormat {
+  font-size: 12px;
+  color: #62768d;
+  padding-top: 8px;
+}
+.cxFormat summary {
+  cursor: pointer;
+}
+.cxReview {
+  text-align: left;
+  display: flex;
+  width: 100%;
+  margin: 8px 0;
+}
+.cxReview + .cxPreview {
+  margin-top: 22px;
+}
+.cxControl {
+  flex-wrap: wrap;
+  padding: 12px 15px;
+  font-size: 13px;
+  color: #607184;
+}
+.cxControl .btn {
+  font-size: 13px;
+  min-height: 32px;
+  padding: 6px 10px;
+}
+.cxManage .cxBetween h3,
+.cxPanel h3 {
+  margin: 0;
+}
+@media (max-width: 850px) {
+  .wbody.connectBody {
+    padding: 24px;
+  }
+  .toolpicker .toolsgrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .cxLayout {
+    grid-template-columns: 166px minmax(0, 1fr);
+    gap: 16px;
+  }
+  .cxAside {
+    padding-right: 8px;
+  }
+}
+@media (max-width: 690px) {
+  .wbody.connectBody {
+    padding: 18px 14px;
+  }
+  .cxBetween h2 {
+    font-size: 19px;
+  }
+  .pathfilters {
+    gap: 5px;
+  }
+  .pathfilters button {
+    flex-wrap: wrap;
+    font-size: 12px;
+    gap: 3px;
+    padding: 9px 0;
+  }
+  .pathfilters button svg {
+    display: none;
+  }
+  .pathfilters button b {
+    font-size: 11px;
+    padding: 0 4px;
+  }
+  .toolpicker .toolsearch select {
+    width: 90px;
+    font-size: 12px;
+    padding: 0 4px;
+  }
+  .toolsearch .wfield input {
+    font-size: 12px;
+    padding-right: 24px;
+    padding-left: 30px;
+  }
+  .toolsearch .wfield > svg {
+    left: 8px;
+  }
+  .toolsearch {
+    gap: 5px;
+  }
+  .toolpicker .toolsgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    max-height: 259px;
+  }
+  .toolpicker .toolsgrid button {
+    gap: 6px;
+    padding: 6px;
+    position: relative;
+  }
+  .toolsgrid .toolTitle b {
+    font-size: 12px;
+  }
+  .toolsgrid button svg {
+    position: absolute;
+    right: 2px;
+    bottom: 2px;
+  }
+  .selectedtools small {
+    display: none;
+  }
+  .cxLayout {
+    display: block;
+  }
+  .cxAside {
+    border: 0;
+    padding: 0;
+  }
+  .cxProgress {
+    padding: 0 0 6px;
+  }
+  .cxRail {
+    display: flex;
+    gap: 4px;
+    overflow: auto;
+    margin-bottom: 13px;
+  }
+  .cxRail button {
+    width: auto;
+    flex: none;
+    white-space: nowrap;
+    padding: 6px;
+    gap: 6px;
+  }
+  .cxRail button .toolMark,
+  .cxRail button small {
+    display: none;
+  }
+  .cxLine,
+  .cxPreview .cxCheck,
+  .cxBox .cxCheck,
+  .cxControl {
+    padding: 11px 10px;
+    gap: 7px;
+  }
+  .cxTabs button,
+  .cxChoice button {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+  .cxFoot {
+    padding: 10px 0;
+    margin-top: 10px;
+  }
+  .pathLabel {
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+  .cxLink {
+    margin-left: 11px;
+    font-size: 12px;
+  }
+  .cxPanel .btn,
+  .cxManage .btn,
+  .cxFoot .btn {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+  .cxTip,
+  .cxIntro,
+  .cxInfo {
+    font-size: 12px;
+  }
+}

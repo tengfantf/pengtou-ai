@@ -1,0 +1,13 @@
+{
+  "name":"pengtou-community",
+  "main":"cloud/community.mjs",
+  "compatibility_date":"2025-11-01",
+  "compatibility_flags":["nodejs_compat"],
+  "preview_urls":false,
+  "durable_objects":{"bindings":[
+    {"name":"DEVICES","class_name":"DeviceRegistry"},
+    {"name":"DIRECTORY","class_name":"Directory"},
+    {"name":"PAIRS","class_name":"TwinPair"}
+  ]},
+  "migrations":[{"tag":"v1","new_sqlite_classes":["DeviceRegistry","Directory","TwinPair"]}]
+}

@@ -1,0 +1,15 @@
+node_modules/
+runtime/
+.wrangler/
+*.app/
+*.pyc
+__pycache__/
+.env*
+.dev.vars*
+*.pem
+*.key
+*.sqlite*
+*.log
+.DS_Store
+prototype/index.html
+碰头 AI 安装包/

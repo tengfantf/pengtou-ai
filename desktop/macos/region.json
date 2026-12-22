@@ -1,0 +1,20 @@
+{
+  "region": "international",
+  "label": "国外版",
+  "name": "碰头 AI",
+  "appId": "local.pengtou.desktop.preview",
+  "winId": "ai.pengtou.desktop",
+  "package": "pengtou-desktop",
+  "winDir": "PengtouAI",
+  "storage": "PengtouLocal",
+  "keychain": "ai.pengtou",
+  "nativeHost": "ai.pengtou.memory",
+  "extensionId": "aiflebonjhaipegenpclejmalnocbpmn",
+  "account": "pengtou-accounts-v1.tengfantf.workers.dev",
+  "relay": "pengtou-pair-v1.tengfantf.workers.dev",
+  "channel": {
+    "host": "updates.invalid",
+    "pub": "khvrzewmpCN4nVeV04Tbxl6RLYyvbG7CD4F-8-EM9Dc"
+  },
+  "site": "https://pengtou-ai.tengfantf.workers.dev/"
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>CFBundleExecutable</key><string>Pengtou</string>
+<key>CFBundleName</key><string>碰头 AI</string>
+<key>CFBundleDisplayName</key><string>碰头 AI</string>
+<key>CFBundleIdentifier</key><string>local.pengtou.desktop.preview</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.28.28</string>
+<key>CFBundleVersion</key><string>98</string>
+<key>NSLocalNetworkUsageDescription</key><string>通过内网或 Tailscale 连接同事的电脑，交换手动或授权自动发出的提问和回复。</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSHumanReadableCopyright</key><string>碰头 AI · 让你的 AI 和我的 AI 先聊聊</string>
+</dict>
+</plist>

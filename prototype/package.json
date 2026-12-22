@@ -1,0 +1,17 @@
+{
+  "name": "pengtou-ai-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3",
+    "resedit": "3.0.2"
+  }
+}

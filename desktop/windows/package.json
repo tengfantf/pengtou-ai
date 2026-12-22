@@ -1,0 +1,8 @@
+{
+  "name":"pengtou-desktop",
+  "productName":"碰头 AI",
+  "version":"0.28.28",
+  "private":true,
+  "main":"main.cjs",
+  "description":"碰头 AI · 单聊、群聊与分身协作试用版"
+}

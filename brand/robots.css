@@ -1,0 +1,45 @@
+.art {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .art .jumper,
+  .art .land,
+  .art .voice,
+  .art .voice rect {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: bob 4.6s ease-in-out infinite;
+  }
+  .art .land {
+    animation-name: land;
+  }
+  .art .reply {
+    animation-delay: -2.3s;
+  }
+  .art .voice {
+    animation-name: speak;
+  }
+  .art .voice rect {
+    animation: syllable 1.15s ease-in-out infinite;
+  }
+  .art .voice rect:first-child { animation-delay: -.22s; }
+  .art .voice rect:last-child { animation-delay: -.45s; }
+  @keyframes bob {
+    0%, 100% { transform: translateY(9px) rotate(1deg); }
+    47% { transform: translateY(-16px) rotate(-1.5deg); }
+  }
+  @keyframes land {
+    0%, 100% { transform: scale(.88); opacity: 1; }
+    47% { transform: scale(1.08); opacity: .5; }
+  }
+  @keyframes speak {
+    0%, 100% { transform: translate(6px, 3px) rotate(5deg); }
+    47% { transform: translate(-6px, -3px) rotate(-5deg); }
+  }
+  @keyframes syllable {
+    0%, 100% { transform: scaleY(.63); }
+    50% { transform: scaleY(1); }
+  }
+}

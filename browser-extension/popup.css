@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  width: 372px;
+  margin: 0;
+  background: #fff;
+  color: #203744;
+  font:
+    14px/1.55 -apple-system,
+    "Microsoft YaHei",
+    sans-serif;
+}
+[hidden] {
+  display: none !important;
+}
+header,
+form,
+.row,
+label,
+.grant {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header {
+  padding: 18px 20px;
+  background: #eef7f5;
+  border-bottom: 1px solid #dceae7;
+}
+h1,
+h2 {
+  font-size: 16px;
+  margin: 0;
+}
+h1 {
+  letter-spacing: 0.4px;
+}
+h2 {
+  font-size: 15px;
+}
+#space,
+p,
+footer,
+#status {
+  font-size: 12px;
+  color: #536875;
+  overflow-wrap: anywhere;
+}
+p {
+  margin: 6px 0 12px;
+}
+main {
+  padding: 16px 20px;
+}
+button,
+input {
+  font: inherit;
+  border-radius: 9px;
+  border: 0;
+}
+button {
+  background: #106d70;
+  color: white;
+  cursor: pointer;
+  padding: 9px 16px;
+  font-weight: 600;
+}
+button:hover {
+  filter: brightness(0.9);
+}
+button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+input#code {
+  border: 1px solid #c5d6d6;
+  flex: 1;
+  width: 0;
+  padding: 9px;
+  letter-spacing: 1px;
+}
+.link {
+  font-size: 12px;
+  margin-left: auto;
+  background: transparent;
+  color: #106d70;
+  white-space: nowrap;
+  padding: 4px 0;
+}
+#rows,
+#grants,
+#fail {
+  overflow: auto;
+  max-height: 165px;
+}
+#rows {
+  border: 1px solid #dfebea;
+  border-radius: 10px;
+}
+label {
+  padding: 9px;
+  cursor: pointer;
+  font-size: 13px;
+}
+label + label {
+  border-top: 1px solid #edf2f2;
+}
+label:hover {
+  background: #f6fafa;
+}
+label span {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  flex: 1;
+}
+input[type="checkbox"] {
+  accent-color: #106d70;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex: none;
+}
+small {
+  color: #106d70;
+}
+.switch {
+  margin-top: 10px;
+  font-weight: 600;
+  padding: 4px 0;
+}
+.wide {
+  width: 100%;
+}
+footer {
+  text-align: center;
+  color: #6a7e86;
+  background: #f7f9fa;
+  padding: 10px;
+}
+#status {
+  margin-top: 12px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  background: #eef7f5;
+  color: #145c59;
+}
+#fail,
+#error {
+  color: #b6422b;
+  white-space: pre-line;
+}
+#error:empty,
+#last:empty {
+  display: none;
+}
+summary,
+.grant {
+  font-size: 12px;
+  cursor: pointer;
+  color: #456371;
+}
+details {
+  margin-top: 10px;
+}

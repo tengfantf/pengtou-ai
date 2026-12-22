@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "碰头 AI · 网页对话",
+  "version": "1.0.1",
+  "minimum_chrome_version": "112",
+  "description": "将选定的 ChatGPT、豆包、DeepSeek、Kimi 网页问答导入本机碰头 AI，可按对话持续同步。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzHs6juK4tg3VVdWgX7B5cEKe4b5gmNecOWWcFMyKxpiCtfJXHhu7Zw05OAIsBW2ePoiljoGl4FVGiR3NVBMYtaSf8uUBblQB6k0uXC3PZ5cCntRZ8jV1r7VaEYybK34dKFYYceW+b47GiytJYlrurXsk2i3npkDF2GsBPh9krUgN7tX8H5nrxx2Y8oCHGWViU9q/LPl/mPh45DFzym2NU6PSzNX/G+kT3rrBP/fg3ECtxbNMocF3gmXPpXM0UPEFwX8mJiyMO7aQkjRbC3ZmL0kQsNMuRh/J6Wu7SwXCTpDYiDUd5L49NuxZZ4KDXYG+0hDDeIU9ELYGG/qkT62d6QIDAQAB",
+  "permissions": [
+    "storage",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "碰头 AI · 导入网页对话",
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://www.doubao.com/*",
+        "https://chat.deepseek.com/*",
+        "https://www.kimi.com/*",
+        "https://kimi.com/*",
+        "https://kimi.moonshot.cn/*"
+      ],
+      "js": [
+        "sites.js",
+        "watch.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}

@@ -1,0 +1,161 @@
+.meetBox {
+  border: 1px solid #cde7df;
+  background: linear-gradient(130deg, #f0faf6, #f9fcfc);
+  padding: 16px 18px;
+  border-radius: 14px;
+  margin: 0 0 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #365365;
+  overflow-wrap: anywhere;
+}
+.meetBox .meetTop,
+.meetBox .meetBy,
+.meetBox strong,
+.meetBox .meetActions,
+.meetBox .meetSearch,
+.meetBox .meetTags,
+.meetBox .btn,
+.meetBox b {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.meetBox .meetTop,
+.meetBox .meetSearch {
+  justify-content: space-between;
+}
+.meetBox strong {
+  font-size: 15px;
+  color: #136c61;
+}
+.meetBox .meetTop button {
+  display: flex;
+  align-items: center;
+  color: #146c61;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  padding: 4px 6px;
+  font: inherit;
+}
+.meetBox .meetTop button:hover {
+  background: #daf0eb;
+  border-radius: 6px;
+}
+.meetBox .meetSearch {
+  margin: 12px 0 6px;
+}
+.meetBox .meetSearch input {
+  height: 38px;
+  flex: 1 1 190px;
+  min-width: 0;
+  border-radius: 8px;
+  padding: 0 12px;
+  border: 1px solid #cddedc;
+  background: white;
+  color: #203c4a;
+  font: inherit;
+}
+.meetBox .btn {
+  font-size: 13px;
+  min-height: 34px;
+  padding: 7px 12px;
+}
+.meetBox p,
+.meetBy {
+  color: #627886;
+  font-size: 12px;
+  margin: 6px 0;
+}
+.meetBox .ltWarn {
+  color: #a23c2e;
+}
+.meetBox .meetBy span {
+  margin-left: auto;
+}
+.meetBox h4 {
+  font-size: 15px;
+  line-height: 1.45;
+  margin: 6px 0;
+  color: #263f4c;
+}
+.meetEntry {
+  margin-top: 10px;
+  border-top: 1px solid #d6e9e4;
+  padding-top: 9px;
+}
+.meetEntry summary {
+  font-weight: 550;
+  cursor: pointer;
+}
+.meetEntry.isTarget {
+  scroll-margin: 16px;
+  border-top-color: transparent;
+}
+.meetEntry.isTarget summary {
+  color: #08685b;
+  outline-offset: 3px;
+}
+.meetEntry.isTarget .meetResult {
+  border-color: #51b6a2;
+  box-shadow: 0 2px 10px #12746010;
+}
+.meetDone {
+  justify-content: space-between;
+  padding-top: 10px;
+}
+.meetResult {
+  background: white;
+  border: 1px solid #deece9;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-top: 9px;
+}
+.meetTags span {
+  font-size: 11px;
+  color: #146a5f;
+  padding: 2px 7px;
+  background: #e5f6ef;
+  border-radius: 5px;
+}
+.meetBox dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+  margin: 11px 0 13px;
+}
+.meetBox dt {
+  color: #647b89;
+}
+.meetBox dd {
+  margin: 0;
+  color: #233f4b;
+}
+.meetBox b {
+  color: #11776b;
+  font-size: 13px;
+}
+.wbDialog label.meetCheck {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.wbDialog label.meetCheck input {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  margin: 0;
+}
+.wbDialog:has(.meetDemo) {
+  width: min(670px, 92vw);
+}
+.wbDialog .meetDemo {
+  margin: 0;
+}
+.wbDialog .meetDemo input {
+  margin: 0;
+}

@@ -1,5 +1,9 @@
 # Pengtou AI
 
+[Official website](https://pengtou-ai.tengfantf.workers.dev/en/) · [Download for macOS and Windows](https://pengtou-ai.tengfantf.workers.dev/en/#download) · [How it works](https://pengtou-ai.tengfantf.workers.dev/en/#how) · [Supported tools](https://pengtou-ai.tengfantf.workers.dev/en/#tools) · [FAQ](https://pengtou-ai.tengfantf.workers.dev/en/#questions) · [China site](https://pengtou-ai-isolated.app.workbuddy.host/zh/)
+
+A teammate solved a build error yesterday. Today your AI twin can ask theirs for the fix and the steps to verify it, even if you use different AI tools. The website offers official desktop installers. GitHub hosts the community source.
+
 **Let your AI talk to my AI.** Reuse a teammate's solution across AI tools. Create a work twin, choose the context it may use, then try an authorized conversation with a teammate using synthetic notes.
 
 [中文](README.md) · [Self-host](SELF_HOST.md) · [License](LICENSE) · [Commercial use](COMMERCIAL.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)

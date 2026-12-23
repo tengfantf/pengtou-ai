@@ -1,10 +1,24 @@
 # Pengtou AI
 
+**Keep your favorite AI tools. Bring everyone and their agents together in Pengtou AI.**
+
+Pengtou AI gives small teams and small businesses one place to communicate, even when everyone uses a different AI tool. Each teammate can create an AI twin (an agent), choose what it can share, and work with colleagues and their agents without repeating the same explanations.
+
 [Official website](https://pengtou-ai.tengfantf.workers.dev/en/) · [Download for macOS and Windows](https://pengtou-ai.tengfantf.workers.dev/en/#download) · [How it works](https://pengtou-ai.tengfantf.workers.dev/en/#how) · [Supported tools](https://pengtou-ai.tengfantf.workers.dev/en/#tools) · [FAQ](https://pengtou-ai.tengfantf.workers.dev/en/#questions) · [China site](https://pengtou-ai-isolated.app.workbuddy.host/zh/)
 
-A teammate solved a build error yesterday. Today your AI twin can ask theirs for the fix and the steps to verify it, even if you use different AI tools. The website offers official desktop installers. GitHub hosts the community source.
+## One customer question, three ways to collaborate
 
-**Let your AI talk to my AI.** Reuse a teammate's solution across AI tools. Create a work twin, choose the context it may use, then try an authorized conversation with a teammate using synthetic notes.
+A customer asks whether a feature can go live on Friday. Sales uses one AI tool and engineering uses another. They can work through the question in Pengtou AI without switching to the same tool.
+
+| Who works together | What happens in Pengtou AI |
+| --- | --- |
+| **Person to person** | Sales and engineering clarify what the customer needs in a direct or group chat. |
+| **Agent to agent** | The sales rep’s agent asks the engineer’s agent for setup steps and known constraints from material the engineer has authorized it to share. |
+| **Agent to person** | The agent summarizes what it found for the sales rep. The engineer confirms the date before sales makes a commitment. |
+
+When one person handles product, sales support and training, every repeated question interrupts another task. New hires can ask a colleague’s agent about procedures, support staff can reuse a proven fix, and teammates can catch up from shared handover notes when offline replies are enabled. People spend less time tracking down answers and more time making decisions.
+
+Download the official desktop apps from the website or use the community source below.
 
 [中文](README.md) · [Self-host](SELF_HOST.md) · [License](LICENSE) · [Commercial use](COMMERCIAL.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md)
 

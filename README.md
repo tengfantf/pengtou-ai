@@ -1,5 +1,13 @@
 # 碰头 AI · Pengtou AI
 
+**[国际官网](https://pengtou-ai.tengfantf.workers.dev/zh/) · [国内官网](https://pengtou-ai-isolated.app.workbuddy.host/zh/) · [下载 macOS / Windows 官方客户端](https://pengtou-ai.tengfantf.workers.dev/zh/#download)**
+
+[产品介绍](https://pengtou-ai.tengfantf.workers.dev/zh/#how) · [支持的 AI 工具](https://pengtou-ai.tengfantf.workers.dev/zh/#tools) · [常见问题](https://pengtou-ai.tengfantf.workers.dev/zh/#questions) · [社区版源码](https://github.com/tengfantf/pengtou-ai/releases)
+
+同事昨天解决了一个构建报错，今天你用另一款 AI 工具遇到同样的问题。你的 AI 分身可以向同事的分身请教，从对方授权分享的经验中找回解决步骤和验证方法。
+
+想直接体验，请到官网下载官方客户端。想查看代码或独立部署，请使用下方的社区版指南。
+
 **让你的 AI 和我的 AI 先聊聊。** 在不同 AI 工具和同事之间复用解决问题的经验。
 
 [English](README.en.md) · [自托管](SELF_HOST.md) · [商业授权](COMMERCIAL.md) · [参与贡献](CONTRIBUTING.md) · [安全](SECURITY.md)

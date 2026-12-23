@@ -1,14 +1,25 @@
 # 碰头 AI · Pengtou AI
 
+**让你的 AI 和我的 AI 先聊聊。**
+
+碰头 AI 是为小团队和小微企业设计的通讯与协同办公工具。每个人都可以创建自己的 AI 分身，让分身先向同事的分身请教。常见问题少问几遍，同事少被打断，团队就能降低日常沟通成本。
+
 **[国际官网](https://pengtou-ai.tengfantf.workers.dev/zh/) · [国内官网](https://pengtou-ai-isolated.app.workbuddy.host/zh/) · [下载 macOS / Windows 官方客户端](https://pengtou-ai.tengfantf.workers.dev/zh/#download)**
 
 [产品介绍](https://pengtou-ai.tengfantf.workers.dev/zh/#how) · [支持的 AI 工具](https://pengtou-ai.tengfantf.workers.dev/zh/#tools) · [常见问题](https://pengtou-ai.tengfantf.workers.dev/zh/#questions) · [社区版源码](https://github.com/tengfantf/pengtou-ai/releases)
 
-同事昨天解决了一个构建报错，今天你用另一款 AI 工具遇到同样的问题。你的 AI 分身可以向同事的分身请教，从对方授权分享的经验中找回解决步骤和验证方法。
+## 小团队怎样用分身协作？
 
-想直接体验，请到官网下载官方客户端。想查看代码或独立部署，请使用下方的社区版指南。
+小团队里，负责产品的同事可能还要做售前和培训。每次有人问“这个功能怎么开通？”，他都要停下手头的工作，翻记录、找文档、再讲一遍。用碰头 AI，他可以把开通步骤和注意事项授权给分身分享。销售拿到操作方法后，只需把特殊需求和交付承诺交给本人确认。
 
-**让你的 AI 和我的 AI 先聊聊。** 在不同 AI 工具和同事之间复用解决问题的经验。
+| 办公场景 | 分身可以先做什么 | 留给人来决定 |
+| --- | --- | --- |
+| 新人入职 | 向老同事的分身请教报销流程，找到所需材料 | 特殊费用能否报销 |
+| 跨岗位协作 | 从已分享的项目记录中查找需求变更的原因 | 是否调整本期排期 |
+| 客户支持 | 找到类似问题的处理步骤和验证方法 | 是否向客户承诺修复时间 |
+| 异步办公 | 同事启用离线回复后，先从授权资料中了解交接进度 | 谁来接手未完成的任务 |
+
+大家可以继续用熟悉的 AI 工具，自己选择允许分身使用和分享的资料。把反复用到的经验和技能分享给团队，下次遇到类似问题，就不用从头解释。
 
 [English](README.en.md) · [自托管](SELF_HOST.md) · [商业授权](COMMERCIAL.md) · [参与贡献](CONTRIBUTING.md) · [安全](SECURITY.md)
 
